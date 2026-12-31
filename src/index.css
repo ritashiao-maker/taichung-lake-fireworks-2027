@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050811;
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display-tc {
+  font-family: "Noto Serif TC", "Noto Sans TC", "Songti TC", "PMingLiU", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek volume slider */
+input[type="range"].firework-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].firework-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #f5d287;
+  border: 1px solid rgba(5, 8, 17, 0.6);
+  box-shadow: 0 0 8px rgba(245, 210, 135, 0.55);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].firework-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type="range"].firework-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #f5d287;
+  border: 1px solid rgba(5, 8, 17, 0.6);
+  box-shadow: 0 0 8px rgba(245, 210, 135, 0.55);
+}
+
+.pb-safe {
+  padding-bottom: max(0.875rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.875rem, env(safe-area-inset-top));
+}
+
+/* Hide scrollbars inside horizontal preset strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

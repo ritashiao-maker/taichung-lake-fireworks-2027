@@ -1,0 +1,6 @@
+{
+  "name": "2027 臺中湖心亭跨年煙火",
+  "description": "以臺中公園湖心亭璀璨夜景為舞台的互動跨年煙火網頁，支援自訂中文文字煙火施放、即時湖面波紋倒影、點擊天空任意放煙火、身歷其境音效與跨年配樂。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
